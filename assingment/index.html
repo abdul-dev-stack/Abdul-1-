@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body id="body">
+    <header id="header">
+        <div class="logo">
+            <h1>ABDUL <span>MUMIN</span></h1>
+        </div>
+        <nav id="nav">
+        
+            <ul class="sidbar">
+                <li onclick=hidesidbar()><a href="#"><i class="fa-solid fa-x"></i></a></li>
+                <li><a href="#">HOME</a></li>
+                <li><a href="#">ABOUT</a></li>
+                <li><a href="#">SERVICE</a></li>
+                <li><a href="#">CONTACT</a></li>
+            </ul>
+            <ul>
+               
+                <li><a href="#">HOME</a></li>
+                <li><a href="#">ABOUT</a></li>
+                <li><a href="#">SERVICE</a></li>
+                <li><a href="#">CONTACT</a></li>
+                <li class="hover" onclick=showsidbar()><a href="#"><i class="fa-solid fa-bars" style="color: #ffffff;"></i></a></li>
+            </ul>
+        </nav>
+        
+    </header>
+    <script>
+        function showsidbar(){
+            const sidbar=document.querySelector('.sidbar')
+            sidbar.style.display='flex'
+        }
+        function hidesidbar(){
+            const sidbar=document.querySelector('.sidbar')
+            sidbar.style.display='none'
+        }
+    </script>
+    
+    
+    <script src="script.js"></script>
+</body>
+</html>
